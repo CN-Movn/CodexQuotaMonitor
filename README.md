@@ -13,7 +13,7 @@
   <img src="https://img.shields.io/badge/Windows-10%20%2F%2011-0078D4?style=flat-square&logo=windows&logoColor=white" alt="Windows 10 / 11">
   <img src="https://img.shields.io/badge/Python-3.10%2B-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python 3.10+">
   <img src="https://img.shields.io/badge/Runtime-Standard%20Library-555?style=flat-square" alt="Standard Library">
-  <a href="./LICENSE"><img src="https://img.shields.io/badge/License-MIT-2f855a?style=flat-square" alt="MIT License"></a>
+  <a href="./LICENSE"><img src="https://img.shields.io/badge/License-MIT--NC-2f855a?style=flat-square" alt="MIT-NC"></a>
 </p>
 
 [为什么有这个工具](#为什么有这个工具) · [核心能力](#核心能力) · [快速开始](#快速开始) · [隐私与安全](#隐私与安全) · [工作原理](#工作原理) · [源码运行](#源码运行) · [构建-exe](#构建-exe)
@@ -309,7 +309,7 @@ auth.json
 
 ## License
 
-MIT License. See [LICENSE](./LICENSE).
+MIT-NC for new original contributions. Commercial use requires prior written permission. Earlier MIT grants remain valid. See [LICENSE](./LICENSE).
 
 ---
 
